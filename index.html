@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Weather App</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container">
+      <h1 class="app-title">🌤 Weather App</h1>
+
+      <div class="search-bar">
+        <input
+          type="text"
+          id="city-input"
+          placeholder="Enter city name…"
+          autocomplete="off"
+        />
+        <button id="search-btn">Search</button>
+      </div>
+
+      <div id="error-msg" class="error hidden"></div>
+
+      <div id="weather-card" class="weather-card hidden">
+        <div class="location-info">
+          <h2 id="city-name"></h2>
+          <p id="country-name"></p>
+        </div>
+
+        <div class="weather-main">
+          <div id="weather-icon" class="weather-icon"></div>
+          <div class="temperature-block">
+            <span id="temperature" class="temperature"></span>
+            <span id="unit" class="unit">°C</span>
+          </div>
+        </div>
+
+        <p id="weather-desc" class="weather-desc"></p>
+
+        <div class="details-grid">
+          <div class="detail-item">
+            <span class="detail-label">Feels Like</span>
+            <span id="feels-like" class="detail-value"></span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Humidity</span>
+            <span id="humidity" class="detail-value"></span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Wind Speed</span>
+            <span id="wind-speed" class="detail-value"></span>
+          </div>
+          <div class="detail-item">
+            <span class="detail-label">Visibility</span>
+            <span id="visibility" class="detail-value"></span>
+          </div>
+        </div>
+
+        <p id="last-updated" class="last-updated"></p>
+      </div>
+
+      <div id="loading" class="loading hidden">
+        <div class="spinner"></div>
+        <p>Fetching weather data…</p>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
